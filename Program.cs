@@ -44,9 +44,49 @@
             //List<string> gradeStrings = grades.Select(g => $"Grade: {g}").ToList();
             //Console.WriteLine("\nString List:");
             //gradeStrings.ForEach(s => Console.WriteLine(s));
-        
+
             #endregion
-         }
+            #region Exercise 2
+        //    // 1- Create Leaderboard (Sorted by score automatically)
+        //    SortedDictionary<int, string> leaderboard = new SortedDictionary<int, string>()
+        //{
+        //    {500, "Ahmed"},
+        //    {200, "Sara"},
+        //    {800, "Ali"},
+        //    {350, "Mona"}
+        //};
+
+        //    // 2- Print all entries (sorted)
+        //    Console.WriteLine("Leaderboard:");
+        //    foreach (var player in leaderboard)
+        //    {
+        //        Console.WriteLine($"Score: {player.Key}, Name: {player.Value}");
+        //    }
+
+        //    // 3- First key and first value
+        //    Console.WriteLine($"\nFirst Score: {leaderboard.First().Key}");
+        //    Console.WriteLine($"First Player: {leaderboard.First().Value}");
+
+        //    // 4- Check if score 500 exists
+        //    bool has500 = leaderboard.ContainsKey(500);
+        //    Console.WriteLine($"\nContains score 500? {has500}");
+
+        //    // 5- Safely get player with score 999
+        //    if (leaderboard.TryGetValue(999, out string? player999))
+        //        Console.WriteLine($"Player with score 999: {player999}");
+        //    else
+        //        Console.WriteLine("Score 999 not found");
+
+        //    // 6- Remove player with score 200
+        //    leaderboard.Remove(200);
+
+        //    Console.WriteLine("\nAfter removing score 200:");
+        //    foreach (var player in leaderboard)
+        //    {
+        //        Console.WriteLine($"Score: {player.Key}, Name: {player.Value}");
+        //    }
+            #endregion
+        }
 
     }
 }
