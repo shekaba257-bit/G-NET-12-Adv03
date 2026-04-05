@@ -216,6 +216,49 @@
             //Console.WriteLine($"\nTryDequeue success? {success}");
             //Console.WriteLine($"Result: {(result ?? "null")}");
             #endregion
+
+            #region Exercise 6
+
+            //// 1-Push 5 URLs: "google.com", "github.com", "stackoverflow.com", "youtube.com", "claude.ai"
+
+            //Stack<string> history = new Stack<string>();
+
+            //history.Push("google.com");
+            //history.Push("github.com");
+            //history.Push("stackoverflow.com");
+            //history.Push("youtube.com");
+            //history.Push("claude.ai");
+
+            //// 2-Use Peek to see the current page (top of stack)
+
+            //Console.WriteLine($"Current Page: {history.Peek()}");
+
+            //// 3-Press "back" 3 times using Pop — print each page you leave
+
+            //Console.WriteLine("\nGoing Back:");
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    string leftPage = history.Pop();
+            //    Console.WriteLine($"Leaving: {leftPage}");
+            //}
+
+            //// 4-Print the current page after going back
+
+            //Console.WriteLine($"\nCurrent Page after back: {history.Peek()}");
+
+            //// 5-Try TryPop on an empty stack — what happens?
+
+            //while (history.Count > 0)
+            //{
+            //    history.Pop();
+            //}
+
+            //// 6. TryPop on empty stack
+            //bool success = history.TryPop(out string? result);
+
+            //Console.WriteLine($"\nTryPop success? {success}");
+            //Console.WriteLine($"Result: {(result ?? "null")}");
+            #endregion
         }
 
     }
