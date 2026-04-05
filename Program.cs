@@ -138,48 +138,83 @@
 
             #region Exercise 4
 
-        //    // 1-Case-insensitive HashSet
-        //    HashSet<string> emails = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-        //{
-        //    "ahmed@test.com",
-        //    "AHMED@test.com",
-        //    "sara@test.com",
-        //    "Sara@Test.Com"
-        //};
+            //    // 1-Case-insensitive HashSet
+            //    HashSet<string> emails = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            //{
+            //    "ahmed@test.com",
+            //    "AHMED@test.com",
+            //    "sara@test.com",
+            //    "Sara@Test.Com"
+            //};
 
-        //    // 2- Print Count
-        //    Console.WriteLine($"Email Count: {emails.Count}");
+            //    // 2- Print Count
+            //    Console.WriteLine($"Email Count: {emails.Count}");
 
-        //    Console.WriteLine("Stored Emails:");
-        //    foreach (var email in emails)
-        //        Console.WriteLine(email);
+            //    Console.WriteLine("Stored Emails:");
+            //    foreach (var email in emails)
+            //        Console.WriteLine(email);
 
-        //    // 3- Sets A and B
-        //    HashSet<int> setA = new HashSet<int> { 1, 2, 3, 4, 5 };
-        //    HashSet<int> setB = new HashSet<int> { 4, 5, 6, 7, 8 };
+            //    // 3- Sets A and B
+            //    HashSet<int> setA = new HashSet<int> { 1, 2, 3, 4, 5 };
+            //    HashSet<int> setB = new HashSet<int> { 4, 5, 6, 7, 8 };
 
-        //    // Union
-        //    var union = new HashSet<int>(setA);
-        //    union.UnionWith(setB);
-        //    Console.WriteLine("\nUnion:");
-        //    Console.WriteLine(string.Join(" ", union));
+            //    // Union
+            //    var union = new HashSet<int>(setA);
+            //    union.UnionWith(setB);
+            //    Console.WriteLine("\nUnion:");
+            //    Console.WriteLine(string.Join(" ", union));
 
-        //    // Intersection
-        //    var intersect = new HashSet<int>(setA);
-        //    intersect.IntersectWith(setB);
-        //    Console.WriteLine("Intersection:");
-        //    Console.WriteLine(string.Join(" ", intersect));
+            //    // Intersection
+            //    var intersect = new HashSet<int>(setA);
+            //    intersect.IntersectWith(setB);
+            //    Console.WriteLine("Intersection:");
+            //    Console.WriteLine(string.Join(" ", intersect));
 
-        //    // Except
-        //    var except = new HashSet<int>(setA);
-        //    except.ExceptWith(setB);
-        //    Console.WriteLine("Except (A - B):");
-        //    Console.WriteLine(string.Join(" ", except));
+            //    // Except
+            //    var except = new HashSet<int>(setA);
+            //    except.ExceptWith(setB);
+            //    Console.WriteLine("Except (A - B):");
+            //    Console.WriteLine(string.Join(" ", except));
 
-        //    // 4- Subset check
-        //    HashSet<int> smallSet = new HashSet<int> { 1, 2 };
-        //    bool isSubset = smallSet.IsSubsetOf(setA);
-        //    Console.WriteLine($"\nIs {{1,2}} subset of A? {isSubset}");
+            //    // 4- Subset check
+            //    HashSet<int> smallSet = new HashSet<int> { 1, 2 };
+            //    bool isSubset = smallSet.IsSubsetOf(setA);
+            //    Console.WriteLine($"\nIs {{1,2}} subset of A? {isSubset}");
+            #endregion
+            #region Exercise 5
+
+            //// 1- Create Queue and enqueue documents
+            //Queue<string> printQueue = new Queue<string>();
+
+            //printQueue.Enqueue("Report.pdf");
+            //printQueue.Enqueue("Invoice.pdf");
+            //printQueue.Enqueue("Letter.docx");
+            //printQueue.Enqueue("Resume.pdf");
+            //printQueue.Enqueue("Photo.jpg");
+
+            //// 2-Print queue contents and count
+            //Console.WriteLine("Queue Contents:");
+            //foreach (var doc in printQueue)
+            //    Console.WriteLine(doc);
+
+            //Console.WriteLine($"Count: {printQueue.Count}");
+
+            //// 3- Peek (next document without removing)
+            //Console.WriteLine($"\nNext to print: {printQueue.Peek()}");
+
+            //// 4- Process the queue
+            //Console.WriteLine("\nProcessing Queue:");
+            //while (printQueue.Count > 0)
+            //{
+            //    string doc = printQueue.Dequeue();
+            //    Console.WriteLine($"Printing: {doc}");
+            //}
+
+            //// 5- TryDequeue on empty queue
+            //bool success = printQueue.TryDequeue(out string result);
+
+            //Console.WriteLine($"\nTryDequeue success? {success}");
+            //Console.WriteLine($"Result: {(result ?? "null")}");
             #endregion
         }
 
